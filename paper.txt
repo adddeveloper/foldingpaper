@@ -1,0 +1,173 @@
+var o = [{
+        text: "You have a piece of paper. It is 0.1mm thick.",
+        image: "paper.jpg",
+        size: "0.1 mm"
+    }, {
+        text: "The thickness of a strand of human hair.",
+        image: "hair.jpg",
+        size: "0.2 mm"
+    }, {
+        text: "The width of a grain of sand.",
+        image: "sand.jpg",
+        size: "0.4 mm"
+    }, {
+        text: "The width of a pencil's tip.",
+        image: "pencil-tip.jpg",
+        size: "0.8 mm"
+    }, {
+        text: "The thickness of a strand of spaghetti.",
+        image: "spaghetti.jpg",
+        size: "1.6 mm"
+    }, {
+        text: "The height of a ladybug.",
+        image: "ladybug.jpg",
+        size: "3.2 mm"
+    }, {
+        text: "The thickness of a sunflower seed.",
+        image: "sunflower-seed.jpg",
+        size: "6.4 mm"
+    }, {
+        text: "The length of a coffee bean.",
+        image: "coffee-bean.jpg",
+        size: "12.8 mm"
+    }, {
+        text: "The width of a penny.",
+        image: "penny.jpg",
+        size: "25.6 mm"
+    }, {
+        text: "The height of a chicken egg.",
+        image: "chicken-egg.jpg",
+        size: "51.2 mm"
+    }, {
+        text: "It's now the height of a hummingbird.",
+        image: "hummingbird.jpg",
+        size: "102.4 mm"
+    }, {
+        text: "The height of a basketball.",
+        image: "basketball.jpg",
+        size: "204.8 mm"
+    }, {
+        text: "The height of a bowling pin.",
+        image: "bowling-pin.jpg",
+        size: "409.6 mm"
+    }, {
+        text: "The height of a cheetah.",
+        image: "cheetah.jpg",
+        size: "819.2 mm"
+    }, {
+        text: "It's now the height of an average woman.",
+        image: "woman.jpg",
+        size: "1.64 m"
+    }, {
+        text: "The length of a Volkswagen Beetle.",
+        image: "beetle.jpg",
+        size: "3.28 m"
+    }, {
+        text: "The height of a giraffe.",
+        image: "giraffe.jpg",
+        size: "6.56 m"
+    }, {
+        text: "About the height of an oak tree.",
+        image: "oak-tree.jpg",
+        size: "13.12 m"
+    }, {
+        text: "The length of a blue whale.",
+        image: "blue-whale.jpg",
+        size: "26.24 m"
+    }, {
+        text: "The wingspan of a Boeing 747.",
+        image: "boeing.jpg",
+        size: "52.48 m"
+    }, {
+        text: "About the height of the Statue of Liberty.",
+        image: "statue-of-liberty.jpg",
+        size: "104.96 m"
+    }, {
+        text: "About the height of the Gateway Arch.",
+        image: "gateway-arch.jpg",
+        size: "209.92 m"
+    }, {
+        text: "Taller than the Eiffel Tower.",
+        image: "eiffel-tower.jpg",
+        size: "419.84 m"
+    }, {
+        text: "It's now as tall as the Burj Khalifa.",
+        image: "burj-khalifa.jpg",
+        size: "839.68 m"
+    }, {
+        text: "The length of the Kentucky Derby.",
+        image: "kentucky.jpg",
+        size: "1.68 km"
+    }, {
+        text: "The length of Central Park.",
+        image: "central-park.jpg",
+        size: "3.36 km"
+    }, {
+        text: "The length of the Las Vegas Strip.",
+        image: "las-vegas.jpg",
+        size: "6.72 km"
+    }, {
+        text: "Taller than Mount Everest.",
+        image: "mount-everest.jpg",
+        size: "13.44 km"
+    }, {
+        text: "Deeper than the Mariana Trench.",
+        image: "mariana-trench.jpg",
+        size: "26.88 km"
+    }, {
+        text: "About the length of Rhode Island.",
+        image: "rhode-island.jpg",
+        size: "53.76 km"
+    }, {
+        text: "The altitude at which space begins.",
+        image: "space.jpg",
+        size: "107.52 km"
+    }, {
+        text: "Longer than the Suez Canal.",
+        image: "suez-canal.jpg",
+        size: "215.04 km"
+    }, {
+        text: "It's now as long as the Grand Canyon.",
+        image: "grand-canyon.jpg",
+        size: "430.08 km"
+    }, {
+        text: "500 laps around Indianapolis Motor Speedway.",
+        image: "indy500.jpg",
+        size: "860.16 km"
+    }, {
+        text: "Longer than California.",
+        image: "california.jpg",
+        size: "1,720.32 km"
+    }, {
+        text: "Longer than the diameter of Pluto.",
+        image: "pluto.jpg",
+        size: "3,440.64 km"
+    }, {
+        text: "About the diameter of Mars.",
+        image: "mars.jpg",
+        size: "6,881.28 km"
+    }, {
+        text: "The distance from New York to Sydney.",
+        image: "newyork-sydney.jpg",
+        size: "13,762.56 km"
+    }, {
+        text: "Tall enough to wrap around the Earth.",
+        image: "earth.jpg",
+        size: "27,525.12 km"
+    }, {
+        text: "Longer than the diameter of Neptune.",
+        image: "neptune.jpg",
+        size: "55,050.24 km"
+    }, {
+        text: "The diameter of Saturn without its rings.",
+        image: "saturn.jpg",
+        size: "110,100.48 km"
+    }, {
+        text: "The diameter of Proxima Centauri, a red star.",
+        image: "ProximaCentauri.jpg",
+        size: "220,200.96 km"
+    }, {
+        text: "Congratulations, after only 42 folds your piece of paper has reached the moon!",
+        image: "moon.jpg",
+        size: "384,400 km"
+    }];

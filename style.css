@@ -1,0 +1,74 @@
+@font-face {
+    font-family: 'one';
+    src: url(/font/Coiny-Regular.ttf);
+}
+
+@font-face {
+    font-family: 'two';
+    src: url(/font/OldEnglishFive-axyVg.ttf);
+}
+
+@font-face {
+    font-family: 'three';
+    src: url(/font/segoen_slboot.ttf);
+}
+
+@font-face {
+    font-family: 'four';
+    src: url(/font/ZYOliver.ttf);
+}
+
+@font-face {
+    font-family: 'five';
+    src: url(/font/ZYPassion.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'three';
+}
+
+b, button {
+    font-family: 'one';
+}
+
+button {
+    cursor: pointer;
+    padding: 0.1rem 1rem;
+}
+
+.container-full {
+    width: 100vw;
+    height: 100vh;
+    background-color: white;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.container {
+    min-width: 30rem;
+    width: fit-content;
+    height: 10rem;
+    min-height: fit-content;
+    /* background-color: #c1c1c1; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    /* padding: 0 1rem; */
+    /* box-shadow: black 3px 3px 6px -2px; */
+}
+
+.container b{
+    /* color: white; */
+    font-size: 1.2rem;
+    white-space: nowrap;
+    /* letter-spacing: 2px; */
+}
+
+#visuals {
+    width: 20rem;
+    margin: 1rem;
+}
